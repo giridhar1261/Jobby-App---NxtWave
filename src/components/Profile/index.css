@@ -1,0 +1,21 @@
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  padding: 18px;
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 26px;
+  margin-bottom: 20px;
+}
+
+.profile-heading {
+  font-family: 'Roboto';
+  color: #6366f1;
+  font-size: 24px;
+}
+
+.profile-para {
+  color: #272727;
+  font-family: 'Roboto';
+  font-size: 16px;
+}

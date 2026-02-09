@@ -1,0 +1,153 @@
+.job-details-main-container {
+  background-color: #000000;
+  min-height: 100vh;
+  padding: 28px;
+}
+
+.job-details-container {
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.description-heading-visit-url-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job-details-description-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 24px;
+}
+.anchor-element {
+  font-family: 'Roboto';
+  color: #6366f1;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.visit-icon {
+  margin-left: 8px;
+}
+
+.job-details-description-para {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.skills-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.skills-lists-container {
+  list-style-type: none;
+  padding-left: 0px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.skill-list-container {
+  width: 45%;
+  display: flex;
+  align-items: center;
+  margin-right: 16px;
+  margin-bottom: 46px;
+}
+
+.skill-image {
+  width: 40px;
+  height: 40px;
+}
+
+.skill-para {
+  font-family: 'Roboto';
+  color: #ffffff;
+  margin-left: 14px;
+}
+
+@media (min-width: 768px) {
+  .skill-list-container {
+    width: 30%;
+  }
+}
+
+.life-at-company-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.life-at-company-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.life-at-company-para {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+@media (min-width: 768px) {
+  .life-at-company-container {
+    flex-direction: row;
+  }
+  .life-at-company-para {
+    margin-right: 20px;
+  }
+}
+
+.similar-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 32px;
+  margin-top: 40px;
+}
+
+.similar-jobs-lists-container {
+  list-style-type: none;
+  padding-left: 0px;
+}
+
+.job-details-failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.job-details-failure-image {
+  width: 80%;
+}
+
+.job-details-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 32px;
+}
+
+.job-details-para {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.job-details-failure-button {
+  width: 100px;
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-weight: 500;
+  background-color: #6366f1;
+  border: none;
+  border-radius: 4px;
+  padding: 8px;
+}

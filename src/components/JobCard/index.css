@@ -1,0 +1,102 @@
+.job-card-container {
+  background-color: #272727;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.link-element {
+  text-decoration: none;
+}
+
+.company-title-rating-container {
+  display: flex;
+  align-items: center;
+}
+
+.job-card-company-logo {
+  width: 70px;
+  height: 70px;
+}
+
+.title-rating-container {
+  margin-left: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.title-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 0px;
+}
+
+.rating-container {
+  margin-top: 0px;
+  display: flex;
+  align-items: center;
+}
+
+.star-icon {
+  color: #fbbf24;
+}
+
+.rating-para {
+  margin-left: 6px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.location-employment-salary-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.loaction-employment-container {
+  display: flex;
+  align-items: center;
+}
+
+.location-container {
+  display: flex;
+  align-items: center;
+}
+
+.loaction-icon {
+  color: #ffffff;
+}
+
+.loaction-para {
+  margin-left: 8px;
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.employment-type-container {
+  margin-left: 26px;
+  display: flex;
+  align-items: center;
+}
+
+.salary-para {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.description-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.description-para {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.8;
+}
